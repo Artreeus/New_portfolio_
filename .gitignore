@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment variables
+.env
+.env*.local
+frontend/.env*.local
+backend/.env
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Production
+frontend/build/
+backend/dist/
+
+# Misc
+.DS_Store
+*.pem
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+
