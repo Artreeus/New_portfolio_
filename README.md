@@ -371,6 +371,6 @@ Give a ⭐️ if this project helped you!
 
 ---
 
-**Built with ❤️ by [Your Name]**
+**Built with ❤️ by [Mahamdul Hasan Ratul]**
 
 "# New_portfolio_" 
